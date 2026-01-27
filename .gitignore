@@ -1,0 +1,9 @@
+**
+!.gitignore
+!/.github/**
+!/ra2yrproto/**
+!/build.sh
+!/LICENSE
+!/pyproject.toml
+!/README.md
+!/setup.py
